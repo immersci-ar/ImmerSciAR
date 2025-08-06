@@ -1,0 +1,21 @@
+<!-- res/drawable/edittext_rounded.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Background color -->
+
+    <!-- Border (optional) -->
+    <stroke
+        android:width="5dp"
+        android:color="@color/black" />
+
+    <!-- Rounded corners -->
+    <corners android:radius="12dp" />
+
+    <!-- Optional padding inside the background -->
+    <padding
+        android:left="12dp"
+        android:top="12dp"
+        android:right="12dp"
+        android:bottom="12dp" />
+</shape>

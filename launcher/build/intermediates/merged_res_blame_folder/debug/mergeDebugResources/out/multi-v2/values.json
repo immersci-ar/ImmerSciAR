@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.DefaultCompany.immersci_ar_test.launcher-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "D:\\ImmerSciAR\\launcher\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "2,2",
+                        "startOffsets": "55,108",
+                        "endColumns": "51,65",
+                        "endOffsets": "104,171"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,109",
+                        "endColumns": "53,67",
+                        "endOffsets": "104,172"
+                    }
+                }
+            ]
+        }
+    ]
+}

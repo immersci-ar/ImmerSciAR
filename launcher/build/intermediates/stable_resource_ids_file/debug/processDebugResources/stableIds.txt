@@ -1,0 +1,6 @@
+com.DefaultCompany.immersci_ar_test:string/game_view_content_description = 0x7f020001
+com.DefaultCompany.immersci_ar_test:string/app_name = 0x7f020000
+com.DefaultCompany.immersci_ar_test:mipmap/app_icon_round = 0x7f010001
+com.DefaultCompany.immersci_ar_test:mipmap/ic_launcher_foreground = 0x7f010003
+com.DefaultCompany.immersci_ar_test:mipmap/ic_launcher_background = 0x7f010002
+com.DefaultCompany.immersci_ar_test:mipmap/app_icon = 0x7f010000

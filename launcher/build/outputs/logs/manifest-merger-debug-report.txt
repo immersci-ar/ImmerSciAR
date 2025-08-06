@@ -1,0 +1,47 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:2:1-5:12
+INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:2:1-5:12
+INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:2:1-5:12
+INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:2:1-5:12
+	package
+		INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:2:70-116
+	android:versionCode
+		INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:2:11-69
+	android:installLocation
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:2:117-157
+application
+ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:3:3-83
+INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:3:3-83
+	android:extractNativeLibs
+		INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml
+	android:label
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:3:16-48
+	android:icon
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:3:49-80
+supports-screens
+ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:4:3-163
+	android:largeScreens
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:4:78-105
+	android:smallScreens
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:4:21-48
+	android:normalScreens
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:4:49-77
+	android:xlargeScreens
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:4:106-134
+	android:anyDensity
+		ADDED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml:4:135-160
+uses-sdk
+INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml
+INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\ImmerSciAR\launcher\src\main\AndroidManifest.xml

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/backgroundLogin"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/beige"
+    tools:context=".Login">
+
+    <View
+        android:id="@+id/circleView"
+        android:layout_width="780dp"
+        android:layout_height="700dp"
+        android:background="@drawable/circle"
+        android:translationX="-320dp"
+        android:translationY="-180dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="VisualLintBounds" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        tools:ignore="MissingConstraints">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/myLogo"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:contentDescription="@string/immerSciLogo"
+            android:src="@drawable/logo"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ImageContrastCheck" />
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/tagLine"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="1dp"
+            android:fontFamily="@font/shrikhand"
+            android:text="@string/tagLine"
+            android:textAlignment="center"
+            android:textColor="@color/tagLineText"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toBottomOf="@id/myLogo"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/myLogo"
+            app:layout_constraintTop_toTopOf="@id/myLogo"
+            tools:ignore="TextContrastCheck" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp"
+        tools:ignore="MissingConstraints">
+
+            <TextView
+                android:id="@+id/studentIDText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="170dp"
+                android:labelFor="@id/studentIDInput"
+                android:text="@string/studentID"
+                android:textColor="@color/text_color_login"
+                android:textSize="12sp"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/studentIDInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:layout_marginTop="5dp"
+                android:autofillHints="studentID"
+                android:background="@drawable/edittext_rounded"
+                android:digits="@string/digits"
+                android:inputType="textCapCharacters|text"
+                android:maxLength="20"
+                android:textColorHint="@color/black"
+                android:labelFor="@id/studentIDText"
+                tools:ignore="VisualLintTextFieldSize" />
+
+        <TextView
+            android:id="@+id/passwordText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:labelFor="@id/passwordInput"
+            android:text="@string/password"
+            android:textColor="@color/text_color_login"
+            android:textSize="12sp"
+            tools:ignore="TextContrastCheck" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp">
+
+        <!-- Password EditText -->
+            <EditText
+                android:id="@+id/passwordInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:maxLength="20"
+                android:autofillHints="password"
+                android:background="@drawable/edittext_rounded"
+                android:textColorHint="@color/black"
+                android:textColor="@color/black"
+                android:labelFor="@id/passwordText"
+                tools:ignore="VisualLintTextFieldSize" />
+
+            <!-- Eye Icon positioned inside top-right -->
+            <ImageView
+                android:id="@+id/eyeIconConfirm"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginEnd="12dp"
+                android:src="@drawable/hide"
+                android:contentDescription="@string/toggle" />
+
+        </FrameLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="10dp"
+            android:paddingHorizontal="12dp">
+
+            <CheckBox
+                android:id="@+id/rememberMeCheckBox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-7dp"
+                android:buttonTint="@color/text_input"
+                android:text="@string/remember"
+                android:textColor="@color/text_input"
+                android:textStyle="bold"
+                tools:ignore="TextContrastCheck,TouchTargetSizeCheck" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+
+            <TextView
+                android:id="@+id/forgotPasswordText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="0dp"
+                android:clickable="true"
+                android:contentDescription="@string/forgetPassword"
+                android:focusable="true"
+                android:gravity="center"
+                android:importantForAccessibility="yes"
+                android:text="@string/forget"
+                android:textColor="@color/text_input"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:ignore="TextContrastCheck,TouchTargetSizeCheck" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/signInButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="75dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/button_rounded"
+            android:gravity="center"
+            android:text="@string/signin"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            tools:ignore="TextContrastCheck,DuplicateSpeakableTextCheck,VisualLintButtonSize" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="60dp"
+            android:text="@string/partner"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_gravity="center" />
+
+        <LinearLayout
+            android:id="@+id/schoolLogos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="3dp">
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:adjustViewBounds="true"
+                android:maxHeight="100dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/slsu"
+                android:contentDescription="@string/conDescSLSU"
+                android:layout_margin="4dp" />
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:adjustViewBounds="true"
+                android:maxHeight="100dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/cit"
+                android:contentDescription="@string/conDescCIT"
+                android:layout_margin="4dp" />
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:adjustViewBounds="true"
+                android:maxHeight="100dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/lpihs"
+                android:contentDescription="@string/conDescLPIHS"
+                android:layout_margin="4dp" />
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:adjustViewBounds="true"
+                android:maxHeight="100dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/science"
+                android:contentDescription="@string/conDescScienceDepartment"
+                android:layout_margin="4dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="@string/noAccount"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_gravity="center_horizontal" />
+
+        <Button
+            android:id="@+id/signUpButton"
+            android:layout_width="240dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/button_round"
+            android:gravity="center"
+            android:text="@string/signUp"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            tools:ignore="TextContrastCheck,DuplicateSpeakableTextCheck,VisualLintBounds" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

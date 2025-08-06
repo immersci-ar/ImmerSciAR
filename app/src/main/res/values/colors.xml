@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="beige">#DAD0B2</color>
+    <color name="gray">#C8C6C6</color>
+    <color name="green_button">#70B45F</color>
+    <color name="text_color_login">#d2ffc7</color>
+    <color name="text_input">#b1d1a9</color>
+    <color name="darkerGreen">#5e8a51</color>
+    <color name="text_input2">#f6f4ec</color>
+    <color name="tagLineText">#EDE4B4</color>
+    <color name="mainMenuButtons">#f6f4ec</color>
+    <color name="beige2">#ebe4d2</color>
+</resources>
